@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: luxora-backend
+    env: python
+    buildCommand: ""
+    startCommand: "gunicorn backend.manage:app --bind 0.0.0.0:$PORT"
+    plan: free
